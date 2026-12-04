@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Household Document Organization and Digital Hygiene at Home | Owen Brooks</title>
+  <meta name="description" content="A lightweight system for organizing personal records, maintaining reliable offline backups, and keeping a ten-minute monthly digital tidy-up routine in Canada.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Owen Brooks">
+  <link rel="canonical" href="https://obrooks-guides29.onrender.com/">
+  <style>
+    :root {
+      --parchment: #f3f5ee;
+      --surface: #ffffff;
+      --pine: #223b2d;
+      --sage: #4b6e56;
+      --ink: #1e2421;
+      --soft: #535e57;
+      --edge: #d5dad0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--parchment);
+      color: var(--ink);
+      font-family: Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 14.8px;
+      line-height: 1.7;
+    }
+    .top-band {
+      background: var(--surface);
+      border-bottom: 3px solid var(--pine);
+      padding: 1.5rem 1.25rem;
+    }
+    .top-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      font-size: 0.77rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--sage);
+    }
+    h1, h2, h3 {
+      font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      color: var(--pine);
+    }
+    .top-inner h1 {
+      margin: 0.4rem 0 0.45rem;
+      font-size: 1.84rem;
+      line-height: 1.24;
+    }
+    .deck {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--soft);
+    }
+    .desk-grid {
+      max-width: 960px;
+      margin: 1.8rem auto 2.6rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 250px;
+      gap: 1.4rem;
+      align-items: start;
+    }
+    @media (max-width: 780px) {
+      .desk-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    article.main-card {
+      background: var(--surface);
+      border: 1px solid var(--edge);
+      padding: 1.85rem 2rem;
+    }
+    @media (max-width: 600px) {
+      article.main-card {
+        padding: 1.35rem 1.1rem;
+      }
+    }
+    article.main-card h2 {
+      margin: 1.75rem 0 0.65rem;
+      font-size: 1.28rem;
+    }
+    article.main-card h2:first-child {
+      margin-top: 0;
+    }
+    ol.step-flow {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.4rem;
+      counter-reset: step;
+    }
+    ol.step-flow li {
+      counter-increment: step;
+      position: relative;
+      padding-left: 2.3rem;
+      margin-bottom: 0.85rem;
+    }
+    ol.step-flow li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0.15rem;
+      width: 1.55rem;
+      height: 1.55rem;
+      border-radius: 50%;
+      background: var(--sage);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    table.cadence-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.1rem 0 1.35rem;
+      font-size: 0.87rem;
+    }
+    table.cadence-table th,
+    table.cadence-table td {
+      border: 1px solid var(--edge);
+      padding: 0.55rem 0.65rem;
+      text-align: left;
+    }
+    table.cadence-table th {
+      background: #eaf0e8;
+      color: var(--pine);
+    }
+    aside.side-rail {
+      background: var(--surface);
+      border: 1px solid var(--edge);
+      border-top: 4px solid var(--sage);
+      padding: 1.25rem;
+      font-size: 0.87rem;
+      color: var(--soft);
+    }
+    aside.side-rail h2 {
+      margin: 0 0 0.6rem;
+      font-size: 1.05rem;
+    }
+    aside.side-rail ul {
+      padding-left: 1.05rem;
+      margin: 0 0 1rem;
+    }
+    aside.side-rail li {
+      margin-bottom: 0.45rem;
+    }
+    footer.page-foot {
+      max-width: 960px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1.25rem;
+      font-size: 0.82rem;
+      color: var(--soft);
+    }
+    a {
+      color: var(--sage);
+      font-weight: 700;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Household Document Organization and Digital Hygiene: Folders, Backups, and Simple Maintenance",
+    "description": "Straightforward method for keeping personal records tidy, naming files consistently, and protecting household data with offline backups.",
+    "inLanguage": "en-CA",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {
+      "@type": "Person",
+      "name": "Owen Brooks",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Toronto, Ontario, Canada"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="top-band">
+    <div class="top-inner">
+      <div class="eyebrow">Household Organization and Digital Hygiene | Toronto | 2026-12-04</div>
+      <h1>Household Document Organization and Digital Hygiene: Folders, Backups, and Simple Maintenance</h1>
+      <p class="deck">By Owen Brooks: less time hunting for notices, receipts, and tax records through a small set of consistent rules.</p>
+    </div>
+  </header>
+
+  <div class="desk-grid">
+    <main>
+      <article class="main-card">
+        <h2>1. Why Six Top-Level Folders Outlast Deep Nested Trees</h2>
+        <p>Leases, utility statements, insurance renewals, warranty receipts, and annual tax notices arrive through both letter mail and digital portals. When a filing system relies on twenty narrow subfolders, people hesitate over where a new PDF belongs and leave everything piling up in the Downloads folder. Six broad categories mirrored between a physical binder and a laptop cover almost every Canadian household: Identity and Health, Housing and Utilities, Work and Tax, Banking and Insurance, Purchases and Warranties, and Personal Photos.</p>
+        <p>Reviewing general retention guidance published on <a href="https://www.canada.ca/" rel="noopener noreferrer">Canada.ca</a> alongside household expenditure benchmarks from <a href="https://www.statcan.gc.ca/" rel="noopener noreferrer">Statistics Canada</a> helps separate records worth keeping for six years or longer from routine receipts that can be cleared each spring.</p>
+
+        <h2>2. Four Habits for Dependable Personal Backups</h2>
+        <p>Consumer cyber-safety advice from the <a href="https://www.cyber.gc.ca/" rel="noopener noreferrer">Canadian Centre for Cyber Security</a> stresses that regular updates, unique passphrases, and disconnected backups remain the most effective defence against hardware failure or accidental deletion:</p>
+        <ol class="step-flow">
+          <li><strong>Name files chronologically:</strong> Use the format <code>YYYY-MM-DD_Provider_Topic.pdf</code> so statements stay sorted automatically without special characters.</li>
+          <li><strong>Unplug the external drive after copying:</strong> A USB drive left plugged in all week shares the same electrical and software risks as the primary laptop.</li>
+          <li><strong>Keep one off-site encrypted copy:</strong> Store irreplaceable identification scans and family photographs on a second encrypted medium kept outside the home.</li>
+          <li><strong>Protect primary accounts with multi-factor sign-in:</strong> Use distinct passphrases for e-mail, banking, and government accounts, managed in a trusted password vault.</li>
+        </ol>
+
+        <h2>3. A Low-Effort Maintenance Schedule</h2>
+        <p>A brief recurring check replaces an entire lost weekend during tax season:</p>
+        <table class="cadence-table">
+          <thead>
+            <tr>
+              <th>Cadence</th>
+              <th>Task</th>
+              <th>Time Needed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monthly</td>
+              <td>Clear Downloads folder, file recent mail, update and unplug external drive</td>
+              <td>10 minutes</td>
+            </tr>
+            <tr>
+              <td>Twice a year</td>
+              <td>Open three random archived files from the backup drive to confirm readability</td>
+              <td>5 minutes</td>
+            </tr>
+            <tr>
+              <td>Annually</td>
+              <td>Check renewal dates, review insurance policies, and shred expired receipts</td>
+              <td>25 minutes</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Keeping both paper binders and digital storage aligned on the same six folders keeps household paperwork calm and predictable all year.</p>
+      </article>
+    </main>
+
+    <aside class="side-rail">
+      <h2>Quick Rules</h2>
+      <ul>
+        <li>Mirror six identical folders across paper binders and computer storage.</li>
+        <li>Disconnect your external backup drive immediately after every sync.</li>
+        <li>Reserve ten minutes on the first Sunday of each month.</li>
+      </ul>
+      <h2>Author Profile</h2>
+      <p><strong>Owen Brooks</strong> publishes practical guides from Toronto on household organization, digital hygiene, public parks, and outdoor planning in Ontario. Informational content only.</p>
+    </aside>
+  </div>
+
+  <footer class="page-foot">
+    Owen Brooks | Toronto, Ontario, Canada | Independent guide to household organization and digital hygiene (2026-12-04)
+  </footer>
+</body>
+</html>
