@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plain-Text Notes and Open Formats for Durable Personal Archives at Home | Owen Brooks</title>
+  <meta name="description" content="How pairing a simple paper notebook with UTF-8 Markdown files and open document formats keeps household notes, recipes, and maintenance logs readable for decades.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Owen Brooks">
+  <link rel="canonical" href="https://obrooks-guides29.onrender.com/notes/plain-text-notes-open-formats-personal-archives.html">
+  <style>
+    :root { --parchment: #f3f5ee; --surface: #ffffff; --pine: #223b2d; --sage: #4b6e56; --ink: #1e2421; --soft: #535e57; --edge: #d5dad0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--parchment); color: var(--ink); font-family: Tahoma, Geneva, Verdana, sans-serif; font-size: 14.8px; line-height: 1.7; }
+    .top-band { background: var(--surface); border-bottom: 3px solid var(--pine); padding: 1.5rem 1.25rem; }
+    .top-inner { max-width: 960px; margin: 0 auto; }
+    .top-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+    .eyebrow { font-size: 0.77rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--sage); }
+    .back-home { font-size: 0.85rem; color: var(--pine); text-decoration: none; font-weight: 700; }
+    h1, h2, h3 { font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; color: var(--pine); }
+    .top-inner h1 { margin: 0.4rem 0 0.45rem; font-size: 1.84rem; line-height: 1.24; }
+    .deck { margin: 0; font-size: 0.9rem; color: var(--soft); }
+    .desk-grid { max-width: 960px; margin: 1.8rem auto 2.6rem; padding: 0 1.25rem; display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 1.4rem; align-items: start; }
+    @media (max-width: 780px) { .desk-grid { grid-template-columns: 1fr; } }
+    article.main-card { background: var(--surface); border: 1px solid var(--edge); padding: 1.85rem 2rem; }
+    @media (max-width: 600px) { article.main-card { padding: 1.35rem 1.1rem; } }
+    article.main-card h2 { margin: 1.75rem 0 0.65rem; font-size: 1.28rem; }
+    article.main-card h2:first-child { margin-top: 0; }
+    table.cadence-table { width: 100%; border-collapse: collapse; margin: 1.1rem 0 1.35rem; font-size: 0.87rem; }
+    table.cadence-table th, table.cadence-table td { border: 1px solid var(--edge); padding: 0.55rem 0.65rem; text-align: left; vertical-align: top; }
+    table.cadence-table th { background: #eaf0e8; color: var(--pine); }
+    aside.side-rail { background: var(--surface); border: 1px solid var(--edge); border-top: 4px solid var(--sage); padding: 1.25rem; font-size: 0.87rem; color: var(--soft); }
+    aside.side-rail h2 { margin: 0 0 0.6rem; font-size: 1.05rem; }
+    aside.side-rail ul { padding-left: 1.05rem; margin: 0 0 1rem; }
+    aside.side-rail li { margin-bottom: 0.45rem; }
+    footer.page-foot { max-width: 960px; margin: 0 auto 2.5rem; padding: 0 1.25rem; font-size: 0.82rem; color: var(--soft); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; }
+    a { color: var(--sage); font-weight: 700; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Plain-Text Notes and Open Formats for Durable Personal Archives at Home",
+    "description": "How pairing a simple paper notebook with UTF-8 Markdown files and open document formats keeps household notes, recipes, and maintenance logs readable for decades.",
+    "inLanguage": "en-CA",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "author": {
+      "@type": "Person",
+      "name": "Owen Brooks",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Toronto, Ontario, Canada"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="top-band">
+    <div class="top-inner">
+      <div class="top-row">
+        <span class="eyebrow">Household Organization and Digital Hygiene #02 | Toronto | 2026-12-13</span>
+        <a class="back-home" href="/">Back to home page</a>
+      </div>
+      <h1>Plain-Text Notes and Open Formats for Durable Personal Archives at Home</h1>
+      <p class="deck">By Owen Brooks: keeping reading logs, home measurements, and seasonal checklists portable without software lock-in.</p>
+    </div>
+  </header>
+  <div class="desk-grid">
+    <main>
+      <article class="main-card">
+        <h2>1. Why Plain Text Outlasts Proprietary Note Apps</h2>
+        <p>A small paper notebook works wonderfully for thinking clearly without notifications, yet certain household details deserve instant keyword search: paint colour codes, furnace filter dimensions, favourite recipes, trail notes, and book lists. Many people tuck those notes into subscription cloud apps, only to discover years later that a pricing change or discontinued feature traps their own writing behind clumsy export menus.</p>
+        <p>Saving personal reference notes as ordinary UTF-8 text or Markdown files (<code>.md</code>) removes that fragility completely. Every desktop and mobile operating system can open, read, and search plain text natively, meaning a file written today in Toronto will still open effortlessly ten or twenty years from now.</p>
+        <h2>2. Choosing Open Formats for Everyday Household Files</h2>
+        <table class="cadence-table">
+          <thead>
+            <tr>
+              <th>Personal Record Type</th>
+              <th>Durable Open Format</th>
+              <th>Practical Benefit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Reading notes, recipes, checklists</td>
+              <td>UTF-8 Plain Text or Markdown (.txt, .md)</td>
+              <td>Tiny file size, instant full-text search, zero vendor lock-in</td>
+            </tr>
+            <tr>
+              <td>Leases, warranties, tax assessments</td>
+              <td>Standard PDF</td>
+              <td>Fixed layout that prints cleanly and stays consistent across devices</td>
+            </tr>
+            <tr>
+              <td>Utility readings and maintenance logs</td>
+              <td>CSV or OpenDocument (.ods)</td>
+              <td>Simple rows and columns readable in any spreadsheet tool</td>
+            </tr>
+            <tr>
+              <td>Reference photos and appliance labels</td>
+              <td>JPEG or PNG</td>
+              <td>Universal image formats supported everywhere without special viewers</td>
+            </tr>
+          </tbody>
+        </table>
+        <h2>3. Protecting Local Archives Without Complexity</h2>
+        <p>Keeping personal notes primarily on your own hardware naturally reduces how much everyday household detail sits across third-party accounts. Consumer security resources from the <a href="https://www.cyber.gc.ca/" rel="noopener noreferrer">Canadian Centre for Cyber Security</a> emphasize regular device updates, encrypted local storage, and disconnected backups, while general digital-literacy guidance on <a href="https://www.canada.ca/" rel="noopener noreferrer">Canada.ca</a> underscores reviewing account privacy settings periodically.</p>
+        <p>A calm monthly habit ties paper and computer together cleanly: spend ten minutes on the last Sunday of each month transcribing the two or three genuinely useful items from your pocket notebook into your local Markdown folder, then include that lightweight folder in your routine backup onto an unplugged external drive. The system stays minimal, searchable, and entirely yours.</p>
+        <p>Adding a short <code>README.txt</code> file at the top of the folder summarizing how sub-files are named and when the external drive was last verified makes the archive even easier to maintain over time. Whether checking an appliance warranty or revisiting an old trail list, every answer remains two clicks away without opening a subscription app.</p>
+      </article>
+    </main>
+    <aside class="side-rail">
+      <h2>Durability Principles</h2>
+      <ul>
+        <li>Use UTF-8 text files that require no paid account to view.</li>
+        <li>Avoid spaces or symbols in long-term archive filenames.</li>
+        <li>Back up your local notes folder once a month onto offline media.</li>
+      </ul>
+      <h2>Author Profile</h2>
+      <p><strong>Owen Brooks</strong> publishes practical guides from Toronto on calm household organization. See the six-folder filing guide on the <a href="/">home page</a>.</p>
+    </aside>
+  </div>
+  <footer class="page-foot">
+    <span>Owen Brooks | Toronto, Ontario, Canada</span>
+    <span><a href="/">Home</a> | 2026-12-13</span>
+  </footer>
+</body>
+</html>
